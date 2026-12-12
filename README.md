@@ -41,6 +41,8 @@ Paid freelance QA engagement covering user-facing and exploratory testing of the
 3. **BUG-2** — the chart buckets events by UTC day while the table uses local time, causing date mismatches around midnight.
 4. **BUG-3** — visual instability of Gmail injections: the eye icon/banner flickers and email content ghosts during transitions. Captured on video; data counters were not affected.
 
+**Start here:** [final QA report](docs/06-final-summary.md) · [functional bug reports](docs/03-bug-reports.md) · [coverage and traceability](docs/02-checklists-and-coverage.md).
+
 ## Documentation navigation
 
 | Document | Purpose |
